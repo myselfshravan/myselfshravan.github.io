@@ -158,11 +158,10 @@ function FeaturedProject({ project, metrics }: { project: Project; metrics?: str
 function ProjectRow({ project }: { project: Project }) {
   const [title, subtitle] = splitName(project.name);
   const links = projectLinks(project);
-  const stars = githubStars(project);
   const primary = links[0];
 
   return (
-    <li className="group grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 border-b border-border/60 py-4 md:grid-cols-[3.5rem_minmax(0,1fr)_4rem_auto] md:items-baseline">
+    <li className="group grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 border-b border-border/60 py-4 md:grid-cols-[3.5rem_minmax(0,1fr)_auto] md:items-baseline">
       <span className="hidden font-mono text-xs text-muted-foreground md:block">
         {project.year}
       </span>
@@ -195,18 +194,8 @@ function ProjectRow({ project }: { project: Project }) {
         )}
         <p className="mt-1 font-mono text-[11px] text-muted-foreground/70 md:hidden">
           {project.year} {CATEGORY_FLAGS[project.category]}
-          {stars > 0 && ` ★ ${stars}`}
         </p>
       </div>
-
-      <span className="hidden items-center justify-end gap-1 font-mono text-xs text-muted-foreground md:inline-flex">
-        {stars > 0 && (
-          <>
-            <Star className="h-3 w-3 fill-current text-yellow-500" />
-            {stars}
-          </>
-        )}
-      </span>
 
       <div className="row-span-2 flex items-start gap-1 md:row-span-1">
         {links.map((link) => {
