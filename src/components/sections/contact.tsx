@@ -223,6 +223,7 @@ export function Contact() {
                                   method.href.startsWith('http') ? '_blank' : '_self',
                                 );
                               }}
+                              aria-label={`Open ${method.title}`}
                               className="opacity-0 group-hover:opacity-100 transition-opacity hidden sm:flex flex-shrink-0"
                             >
                               <Send className="h-4 w-4" />

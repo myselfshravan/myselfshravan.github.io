@@ -110,7 +110,7 @@ function FeaturedProject({ project, metrics }: { project: Project; metrics?: str
       </div>
 
       <h3 className="font-mono text-2xl font-bold tracking-tight text-foreground">{title}</h3>
-      {subtitle && <p className="mt-1 text-base text-primary/90">{subtitle}</p>}
+      {subtitle && <p className="mt-1 text-base text-primary">{subtitle}</p>}
 
       {project.description && (
         <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{project.description}</p>
@@ -123,7 +123,7 @@ function FeaturedProject({ project, metrics }: { project: Project; metrics?: str
       )}
 
       {project.tech && (
-        <p className="mt-4 font-mono text-xs text-muted-foreground/80">{project.tech}</p>
+        <p className="mt-4 font-mono text-xs text-muted-foreground">{project.tech}</p>
       )}
 
       {links.length > 0 && (
@@ -182,7 +182,7 @@ function ProjectTile({ project }: { project: Project }) {
           {project.year}
         </span>
       </div>
-      {subtitle && <p className="mt-0.5 text-sm text-primary/85">{subtitle}</p>}
+      {subtitle && <p className="mt-0.5 text-sm text-primary">{subtitle}</p>}
       {project.description && (
         <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted-foreground">
           {project.description}
@@ -310,11 +310,11 @@ export function Projects() {
                   className={cn(
                     'rounded-md border px-2.5 py-1 font-mono text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary',
                     active
-                      ? 'border-primary bg-primary/15 text-primary'
+                      ? 'border-primary bg-primary/15 text-foreground'
                       : 'border-border text-muted-foreground hover:border-primary/40 hover:text-foreground',
                   )}
                 >
-                  {category ?? 'All'} <span className="opacity-60">{count}</span>
+                  {category ?? 'All'} <span className={active ? 'text-primary' : undefined}>{count}</span>
                 </button>
               );
             })}

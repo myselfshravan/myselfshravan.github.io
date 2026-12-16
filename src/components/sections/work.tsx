@@ -70,6 +70,7 @@ export function Work() {
                                 posthog.capture('work_company_clicked', { company: job.company });
                                 window.open(job.website, '_blank');
                               }}
+                              aria-label={`${job.company} website (opens in a new tab)`}
                               className="text-primary hover:text-primary/80 transition-colors"
                             >
                               <ExternalLink className="h-4 w-4" />

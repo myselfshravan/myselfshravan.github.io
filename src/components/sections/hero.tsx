@@ -908,9 +908,12 @@ export function Hero() {
 
       <div className="container mx-auto w-full px-2 sm:px-6 lg:px-8 relative z-10 max-w-4xl">
         <div className="text-center space-y-8">
+          <h1 className="sr-only">
+            {portfolioData.personal.name}, {portfolioData.personal.title}
+          </h1>
           {/* Terminal Header */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="bg-card/70 backdrop-blur-sm border border-primary/20 rounded-lg p-3 sm:p-6 font-mono text-left max-w-2xl mx-auto shadow-xl hover:shadow-2xl hover:shadow-primary/20 transition-all duration-500 hover:border-primary/40 hover:bg-card/80 overflow-auto"
@@ -1115,7 +1118,7 @@ export function Hero() {
 
           {/* Bio Statement */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             className="max-w-2xl mx-auto"
@@ -1127,7 +1130,7 @@ export function Hero() {
 
           {/* CTA Buttons */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.7 }}
             className="flex flex-col sm:flex-row gap-4 justify-center"
@@ -1200,7 +1203,7 @@ export function Hero() {
 
           {/* Quick Links */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.9 }}
             className="flex justify-center gap-6 text-sm text-muted-foreground"
@@ -1247,6 +1250,7 @@ export function Hero() {
           variant="ghost"
           size="icon"
           onClick={() => scrollToSection('#projects')}
+          aria-label="Scroll to projects"
           className="rounded-full hover:bg-primary/10"
         >
           <ArrowDown className="h-6 w-6 text-muted-foreground" />

@@ -175,6 +175,7 @@ export function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => posthog.capture('footer_social_clicked', { platform })}
+                    aria-label={platform}
                     className="p-2 bg-muted/20 hover:bg-primary/10 rounded-lg text-muted-foreground hover:text-primary transition-all duration-300"
                     whileHover={{ scale: 1.1, y: -2 }}
                     whileTap={{ scale: 0.95 }}
@@ -234,6 +235,7 @@ export function Footer() {
               variant="ghost"
               size="icon"
               onClick={scrollToTop}
+              aria-label="Back to top"
               className="rounded-full hover:bg-primary/10"
             >
               <ArrowUp className="h-4 w-4" />

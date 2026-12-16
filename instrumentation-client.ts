@@ -25,6 +25,16 @@ if (typeof window !== 'undefined') {
   }
 }
 
+// Exceptions raised by in-app browsers and link scanners, seen in PostHog:
+// - Instagram/Facebook Android WebView bridge torn down mid-visit.
+// - Microsoft Safe Links / Outlook scanner probing the page.
+// - Cross-origin script errors the browser hides all detail of.
+const THIRD_PARTY_EXCEPTIONS = [
+  /Java object is gone/,
+  /Object Not Found Matching Id/,
+  /^Script error\.?$/,
+];
+
 posthog.init(process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN!, {
   // Reverse proxy on our own domain; bypasses ad blockers
   api_host: 'https://s.shravanrevanna.me',
@@ -56,6 +66,14 @@ posthog.init(process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN!, {
   // Keep dead-clicks off: its addon is the part that historically failed through
   // the proxy and we don't act on it for a static portfolio.
   capture_dead_clicks: false,
+
+  // Drop exceptions that come from the visitor's environment, not this site, so
+  // error tracking only shows bugs we can fix. Everything else is still sent.
+  before_send: (event) => {
+    if (event?.event !== '$exception') return event;
+    const message = String(event.properties?.$exception_values?.[0] ?? '');
+    return THIRD_PARTY_EXCEPTIONS.some((pattern) => pattern.test(message)) ? null : event;
+  },
 
   debug: process.env.NODE_ENV === 'development',
 });
