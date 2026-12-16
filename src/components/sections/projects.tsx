@@ -41,7 +41,7 @@ interface ProjectLink {
 }
 
 // Rows shown in the index before "show all".
-const INDEX_PREVIEW = 8;
+const INDEX_PREVIEW = 9;
 
 const CATEGORY_FLAGS: Record<string, string> = {
   'AI & agents': '--ai',
@@ -155,67 +155,60 @@ function FeaturedProject({ project, metrics }: { project: Project; metrics?: str
   );
 }
 
-function ProjectRow({ project }: { project: Project }) {
+function ProjectTile({ project }: { project: Project }) {
   const [title, subtitle] = splitName(project.name);
   const links = projectLinks(project);
   const primary = links[0];
 
   return (
-    <li className="group grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 border-b border-border/60 py-4 md:grid-cols-[3.5rem_minmax(0,1fr)_auto] md:items-baseline">
-      <span className="hidden font-mono text-xs text-muted-foreground md:block">
-        {project.year}
-      </span>
-
-      <div className="min-w-0">
-        <h4 className="font-mono text-sm font-semibold text-foreground">
+    <li className="group relative flex flex-col rounded-lg border border-border/70 bg-card/40 p-4 transition-colors hover:border-primary/50 hover:bg-card/70 focus-within:border-primary/50">
+      <div className="flex items-baseline justify-between gap-3">
+        <h4 className="font-mono text-base font-semibold text-foreground group-hover:text-primary">
           {primary ? (
             <a
               href={primary.url}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => trackProjectLink(project, primary, 'index_title')}
-              className="decoration-primary/60 underline-offset-4 hover:text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              onClick={() => trackProjectLink(project, primary, 'index_tile')}
+              className="after:absolute after:inset-0 after:rounded-lg focus-visible:outline-none"
             >
               {title}
             </a>
           ) : (
             title
           )}
-          {subtitle && (
-            <span className="ml-2 font-sans text-sm font-normal text-muted-foreground">
-              {subtitle}
-            </span>
-          )}
         </h4>
-        {project.description && (
-          <p className="mt-1 max-w-3xl text-sm leading-relaxed text-muted-foreground/90 line-clamp-2">
-            {project.description}
-          </p>
-        )}
-        <p className="mt-1 font-mono text-[11px] text-muted-foreground/70 md:hidden">
-          {project.year} {CATEGORY_FLAGS[project.category]}
+        <span className="shrink-0 font-mono text-[11px] text-muted-foreground">
+          {project.year}
+        </span>
+      </div>
+      {subtitle && <p className="mt-0.5 text-sm text-primary/85">{subtitle}</p>}
+      {project.description && (
+        <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-muted-foreground">
+          {project.description}
         </p>
-      </div>
+      )}
 
-      <div className="row-span-2 flex items-start gap-1 md:row-span-1">
-        {links.map((link) => {
-          const Icon = link.icon;
-          return (
-            <a
-              key={link.type}
-              href={link.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => trackProjectLink(project, link, 'index_icon')}
-              aria-label={`${title}: ${link.label}`}
-              title={link.label}
-              className="rounded-md p-1.5 text-muted-foreground transition-colors hover:bg-primary/10 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-            >
-              <Icon className="h-4 w-4" />
-            </a>
-          );
-        })}
-      </div>
+      {links.length > 0 && (
+        <div className="relative z-10 mt-auto flex flex-wrap gap-x-3 gap-y-1 pt-3">
+          {links.map((link) => {
+            const Icon = link.icon;
+            return (
+              <a
+                key={link.type}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackProjectLink(project, link, 'index_link')}
+                className="inline-flex items-center gap-1 rounded font-mono text-xs text-muted-foreground transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                <Icon className="h-3.5 w-3.5" />
+                {link.label}
+              </a>
+            );
+          })}
+        </div>
+      )}
     </li>
   );
 }
@@ -327,9 +320,9 @@ export function Projects() {
             })}
           </div>
 
-          <ul className="border-t border-border/60">
+          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {visible.map((project) => (
-              <ProjectRow key={project.name} project={project} />
+              <ProjectTile key={project.name} project={project} />
             ))}
           </ul>
 
@@ -340,9 +333,9 @@ export function Projects() {
                 setShowAll(true);
                 posthog.capture('projects_show_all_clicked', { hidden });
               }}
-              className="mt-4 rounded-md font-mono text-sm text-primary underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              className="mt-4 w-full rounded-lg border border-dashed border-primary/40 py-3 font-mono text-sm text-primary transition-colors hover:border-primary hover:bg-primary/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
-              Show {hidden} more
+              Show {hidden} more projects
             </button>
           )}
         </div>
