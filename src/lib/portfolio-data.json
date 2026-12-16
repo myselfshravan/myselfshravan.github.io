@@ -141,7 +141,10 @@
         "linkText": "Read the Story",
         "description": "Six AI agents that argue bull vs bear before every trade, then pull the trigger. Dropped into the March 2026 crash with a ₹10L book, they turned it into ₹23.66L in 10 days. Live market data, paper fills, and real execution is one place_order() away.",
         "tech": "Multi-agent orchestration, LLMs, real-time market data",
-        "metrics": "₹10L → ₹23.66L in 10 days, 483 debates, 148 trades, all for $0.87 a day"
+        "metrics": "₹10L → ₹23.66L in 10 days, 483 debates, 148 trades, all for $0.87 a day",
+        "category": "AI & agents",
+        "year": 2026,
+        "featured": true
       },
       {
         "name": "Atlas - Every Project I've Ever Shipped, as a Universe",
@@ -151,7 +154,22 @@
         "description": "Every project I've ever built, indexed and turned into an explorable 3D universe. Zoom from the cosmos into galaxies of work, into star systems where each project's languages orbit as planets, down to code cities where every file is a tower. A ray-traced black hole sits at the centre and a time machine replays 2021 to now month by month.",
         "tech": "Python + SQLite FTS5 indexer, three.js, HDR bloom, MCP server, Cloudflare Pages",
         "metrics": "347 projects, 1.17M lines of code, 4,979 commits, 28K symbols, 248 HTTP endpoints, 2021 to 2026",
-        "live_stats": "atlas"
+        "live_stats": "atlas",
+        "category": "Dev tools",
+        "year": 2026,
+        "featured": true
+      },
+      {
+        "name": "Ambilight + Dexi - ESP32 Home Hacks",
+        "github_url": "https://github.com/myselfshravan/iot-hacks",
+        "blog_url": "https://blog.shravanrevanna.me/i-built-my-own-ambilight-for-under-1k",
+        "demo_url": "https://youtu.be/OhIqszJstaU",
+        "description": "Wrapped 102 LEDs around my monitor and made them follow the screen live over Wi-Fi, driven by one ESP32 running firmware I wrote from scratch. The same chip runs Dexi, an AI desk pet with an LLM brain and memory, plus an IR hub that replays a reverse-engineered Daikin AC protocol through Alexa.",
+        "tech": "ESP32, C++, WS2812B, HyperHDR over UDP, LLM brain",
+        "metrics": "102 LEDs, ~75 ms screen-to-strip, whole build under ₹1,000",
+        "category": "Hardware hacks",
+        "year": 2026,
+        "featured": true
       },
       {
         "name": "Spider - Fashion Catalog Engine",
@@ -159,7 +177,9 @@
         "linkText": "Read the Brief",
         "description": "A refinery that turns 114 fashion storefronts across ten different tech stacks into one clean catalog, normalizing every product into a single Product/Style/SKU schema. Crawls on a schedule, runs from a console, serves over an API. Available to acquire.",
         "tech": "Python, 119 storefront adapters, universal schema, idempotent upserts",
-        "metrics": "963.6K styles, 4.9M SKUs under daily price watch, 114 sources, 31k LOC, 221 tests, zero dead-letters"
+        "metrics": "963.6K styles, 4.9M SKUs under daily price watch, 114 sources, 31k LOC, 221 tests, zero dead-letters",
+        "category": "Products",
+        "year": 2026
       },
       {
         "name": "Oracle - A Queryable Model of Your Relationships",
@@ -167,7 +187,9 @@
         "linkText": "Read the Project Page",
         "description": "Turns years of chat exports into a living dossier for every relationship, a measured model of what your messages actually do to people, and a reply tool tuned to your own voice. Quotes are verified in code, and effects only ship if they replicate on held-out days. Headed for open source.",
         "tech": "Node.js ESM pipeline, Claude Opus + Haiku, TypeSafe Jev, local embeddings, React viewer",
-        "metrics": "129K messages, 34K replies measured, 380 quotes machine-verified, voice match 39.9% to 45.7% against a 50% ceiling, 56 tests"
+        "metrics": "129K messages, 34K replies measured, 380 quotes machine-verified, voice match 39.9% to 45.7% against a 50% ceiling, 56 tests",
+        "category": "AI & agents",
+        "year": 2026
       },
       {
         "name": "WhisperTxt - Transcribe Anything in Your Browser",
@@ -177,7 +199,9 @@
         "linkText": "Try It Live",
         "description": "Drop any audio or video and get the words back, with no server anywhere. Your browser decodes the file, slices it into overlapping chunks and sends them straight to Groq Whisper on your own API key. Words light up as you listen, every transcript is searchable, and a rate limit or a closed tab never costs you progress. Open source, and a strict CSP proves your files only ever go to Groq.",
         "tech": "React 19, TypeScript, Web Workers, WebCodecs, ffmpeg.wasm, IndexedDB, Groq Whisper",
-        "metrics": "19-minute recording transcribed in under 8 seconds, zero servers, 41 unit tests, 9 browser tests"
+        "metrics": "19-minute recording transcribed in under 8 seconds, zero servers, 41 unit tests, 9 browser tests",
+        "category": "Dev tools",
+        "year": 2026
       },
       {
         "name": "DroneMind - Autonomous DJI Mini 3",
@@ -186,7 +210,10 @@
         "linkText": "View Project",
         "description": "Turns a stock DJI Mini 3 into an AI agent running a perceive-reason-act loop: live RTMP vision, object detection and tracking, AI planning, then flight commands back through DJI Virtual Stick.",
         "tech": "Python, RTMP, YOLO, DJI Virtual Stick",
-        "metrics": "Live vision co-pilot and follow-me autonomy with built-in safety controls"
+        "metrics": "Live vision co-pilot and follow-me autonomy with built-in safety controls",
+        "category": "Hardware hacks",
+        "year": 2026,
+        "featured": true
       },
       {
         "name": "Xiaomi Camera Robot - Self-Tracking on Stock Firmware",
@@ -194,7 +221,9 @@
         "linkText": "Read the Story",
         "description": "Reverse-engineered a sealed Xiaomi camera into a self-tracking robot on stock firmware: no flashing, no cloud. Follows a person, a named object, or any box you drag on the frame.",
         "tech": "Reverse engineering, Python, object detection, closed-loop control",
-        "metrics": "Control loop engineered around a measured 1.4s command-to-motion lag"
+        "metrics": "Control loop engineered around a measured 1.4s command-to-motion lag",
+        "category": "Hardware hacks",
+        "year": 2026
       },
       {
         "name": "NoteRep",
@@ -205,7 +234,9 @@
         "linkText": "Visit Website",
         "description": "The go-to exam-prep platform for 2,000+ students, packing 10+ tools into one place: live timetables, real-time calendars, an AI chatbot, a mini SIS and open-source community notes.",
         "tech": "Next.js, TypeScript, Firebase, Vercel",
-        "metrics": "2,000+ students, 95K+ views, ~50K Google impressions and ~6K search clicks in 16 months, #1 on Google search"
+        "metrics": "2,000+ students, 95K+ views, ~50K Google impressions and ~6K search clicks in 16 months, #1 on Google search",
+        "category": "Products",
+        "year": 2023
       },
       {
         "name": "ParseFi - AI Statement Analyzer",
@@ -215,7 +246,9 @@
         "linkText": "Try It Out",
         "description": "AI-powered HDFC bank statement explorer: chat with your finances over MCP, with smart auto-tagging and automatic reconciliation of statements and transactions.",
         "tech": "React, LLM Integration (text2sql), Supabase - PostgreSQL",
-        "metrics": "Text-to-SQL chat, B-tree optimized queries, auto-tagged transactions, smart reconciliation"
+        "metrics": "Text-to-SQL chat, B-tree optimized queries, auto-tagged transactions, smart reconciliation",
+        "category": "AI & agents",
+        "year": 2025
       },
       {
         "name": "third-eye - Page Intelligence API",
@@ -223,7 +256,9 @@
         "linkText": "View Project",
         "description": "Open-source API that screenshots any page and pulls structured product data (title, brand, price, sizes) off it, including sites sitting behind bot protection. Self-hosted and free.",
         "tech": "TypeScript, Patchright stealth, Playwright, Fastify",
-        "metrics": "Structured extraction from bot-protected pages, self-hosted"
+        "metrics": "Structured extraction from bot-protected pages, self-hosted",
+        "category": "Dev tools",
+        "year": 2026
       },
       {
         "name": "T-CRIS - Cancer Recurrence Intelligence",
@@ -231,7 +266,9 @@
         "linkText": "View Project",
         "description": "Cancer recurrence prediction built on survival models with counterfactual analysis, surfaced through an interactive dashboard a clinician can actually interrogate.",
         "tech": "Python, survival modelling, counterfactual analysis",
-        "metrics": "Survival models plus counterfactuals behind a clinical dashboard"
+        "metrics": "Survival models plus counterfactuals behind a clinical dashboard",
+        "category": "AI & agents",
+        "year": 2025
       },
       {
         "name": "Forkcast - Plan your meals",
@@ -241,7 +278,9 @@
         "linkText": "Try Web App",
         "description": "Personalized BMI-based meal generator using Llama 70B to craft perfect calorie-matched nutrition plans tailored to your body's needs",
         "tech": "Python, Streamlit, Llama 70B LLM",
-        "metrics": "56 GitHub stars and 41 Forks"
+        "metrics": "56 GitHub stars and 41 Forks",
+        "category": "AI & agents",
+        "year": 2023
       },
       {
         "name": "VigilAI - IoT Health Monitor",
@@ -251,7 +290,9 @@
         "linkText": "View Website",
         "description": "Affordable elderly healthcare system with ESP32 sensors featuring AI-powered voice and chat interfaces for direct interaction with real-time vital monitoring",
         "tech": "ESP32, Python, Firebase RealtimeDB, LLMs",
-        "metrics": "Real-time vitals tracking, anomaly detections with call alert system"
+        "metrics": "Real-time vitals tracking, anomaly detections with call alert system",
+        "category": "Hardware hacks",
+        "year": 2024
       },
       {
         "name": "Enigma Escape",
@@ -261,7 +302,9 @@
         "linkText": "Play Game",
         "description": "AI manipulation game where players must prompt to make LLMs respond with the specified phrases without directly asking.",
         "tech": "Streamlit, Llama-2-70b, Firebase",
-        "metrics": "Prompt-injection game: social engineering, but for LLMs"
+        "metrics": "Prompt-injection game: social engineering, but for LLMs",
+        "category": "AI & agents",
+        "year": 2024
       },
       {
         "name": "F&B QR Ordering System",
@@ -272,7 +315,73 @@
         "linkText": "Live Demo",
         "description": "QR-based table food ordering system with real-time kitchen updates and seamless digital billing and built-in NGO contribution feature for socially conscious dining",
         "tech": "React, TypeScript, Node.js, AWS S3",
-        "metrics": "2000+ monthly users, 100+ daily orders"
+        "metrics": "2000+ monthly users, 100+ daily orders",
+        "category": "Products",
+        "year": 2025
+      },
+      {
+        "name": "Lexi - A Groq Brain for Amazon Echo",
+        "github_url": "https://github.com/myselfshravan/lexi",
+        "blog_url": "https://blog.shravanrevanna.me/building-an-ai-alexa-with-groq",
+        "description": "A custom Alexa skill that never refuses a question and runs the whole house in plain English: lights, AC, gate, scenes. Self-hosted on my LAN, so it talks to devices a cloud Lambda never could.",
+        "tech": "Alexa Skills Kit, Groq, Python, tool calling, smart-home APIs",
+        "metrics": "~0.8 s answers, 640 ms smart-home actions, $0 to run",
+        "category": "Hardware hacks",
+        "year": 2026
+      },
+      {
+        "name": "miband-lit - Live Heart Rate from a ₹2k Band",
+        "github_url": "https://github.com/myselfshravan/miband-lit",
+        "blog_url": "https://blog.shravanrevanna.me/i-reverse-engineered-my-2k-mi-band-to-read-my-heart-rate-live-on-my-mac-and-sync-with-smart-lights",
+        "description": "Cracked the Mi Band 5's Bluetooth auth handshake to stream heart rate live to my Mac, push notifications and vibrations back to the band, and drive a smart bulb from my pulse. No Zepp app.",
+        "tech": "Python, BLE (bleak), Streamlit, SQLite",
+        "metrics": "Real-time BPM over BLE, two-way control of the band",
+        "category": "Hardware hacks",
+        "year": 2026
+      },
+      {
+        "name": "LabHub - GitLab, Made to Feel Like GitHub",
+        "github_url": "https://github.com/myselfshravan/LabHub",
+        "description": "Chrome extension that reskins GitLab merge requests, diffs and lists into GitHub's layout, and keeps MR and pipeline status live so it's never stale. Works on gitlab.com and self-hosted instances.",
+        "tech": "Chrome extension (MV3), TypeScript, CI releases",
+        "category": "Dev tools",
+        "year": 2026
+      },
+      {
+        "name": "cc-spend - What Claude Code Really Costs",
+        "github_url": "https://github.com/myselfshravan/cc-spend",
+        "website_url": "https://www.npmjs.com/package/@shravanrevanna/cc-spend",
+        "linkText": "npm",
+        "description": "One npx command opens a local dashboard of Claude Code tokens, API-equivalent spend and cache savings by day, model, project, session and turn. Reads every config folder; never sends data anywhere.",
+        "tech": "Node.js, npm package, local dashboard",
+        "metrics": "npx @shravanrevanna/cc-spend",
+        "category": "Dev tools",
+        "year": 2026
+      },
+      {
+        "name": "Switchman - The Browser Picker That Learns",
+        "github_url": "https://github.com/myselfshravan/switchman",
+        "description": "macOS menu-bar app that becomes your default browser and sends every link to the right one: work Chrome, personal Brave. It learns rules from your choices by domain, path, account and source app.",
+        "tech": "Swift, macOS menu-bar app, rule-learning engine",
+        "category": "Dev tools",
+        "year": 2026
+      },
+      {
+        "name": "Home Lab - Old Phone + Old Laptop, Always On",
+        "github_url": "https://github.com/myselfshravan/droidvm",
+        "description": "Turned a drawer Android phone (Termux, no root) and an old laptop (WSL2) into 24/7 servers with Tailscale, Cloudflare Tunnels and public health endpoints, hosting my AI agents at home.",
+        "tech": "Termux, WSL2, Tailscale, Cloudflare Tunnel, FastAPI",
+        "category": "Dev tools",
+        "year": 2025
+      },
+      {
+        "name": "sidepage - A Digital Publishing House",
+        "github_url": "https://github.com/myselfshravan/sidepage",
+        "website_url": "https://sidepage.vercel.app",
+        "description": "Publishing platform for memoir and fiction: an author studio, immutable editions with real dates, and a reader built for long attention. Agents can draft and publish over MCP.",
+        "tech": "Next.js 16, Firebase, Tiptap, MCP, Playwright",
+        "category": "Products",
+        "year": 2026
       }
     ],
     "automation": [
@@ -283,7 +392,9 @@
         "linkText": "View Project",
         "description": "Sniffed Philips Wiz bulbs, found they take raw JSON over UDP 38899, and turned them into a music visualizer, a DIY Ambilight and a live stock-market ticker.",
         "tech": "Python, local UDP API, Groww API",
-        "metrics": "19 GitHub stars, ~93ms Ambilight sync, earned official Groww API access"
+        "metrics": "19 GitHub stars, ~93ms Ambilight sync, earned official Groww API access",
+        "category": "Hardware hacks",
+        "year": 2025
       },
       {
         "name": "PariScrapper - Betting Arbitrage Monitor",
@@ -292,7 +403,9 @@
         "linkText": "View Project",
         "description": "Real-time odds monitor that scrapes bookmakers, computes their margins and flags guaranteed-profit arbitrage windows the moment they open.",
         "tech": "Python, Flask, Selenium, WebSockets, Streamlit",
-        "metrics": "Live margin math and arbitrage detection across bookmakers"
+        "metrics": "Live margin math and arbitrage detection across bookmakers",
+        "category": "Automation",
+        "year": 2025
       },
       {
         "name": "Clicks before Chopsticks",
@@ -301,7 +414,9 @@
         "linkText": "Read Article",
         "description": "Python script that secures Naru Noodle Bar reservations in seconds, beating the 2-minute sellout window every Monday at 8 PM",
         "tech": "Python, Selenium",
-        "metrics": "Never missed a reservation"
+        "metrics": "Never missed a reservation",
+        "category": "Automation",
+        "year": 2025
       },
       {
         "name": "IPL Ticket Automation",
@@ -309,7 +424,9 @@
         "linkText": "Read Article",
         "description": "Automated booking for sell-out IPL matches, plus a notifier that fires the moment tickets drop.",
         "tech": "Python, Web Automation",
-        "metrics": "Booked tickets for sell-out RCB matches"
+        "metrics": "Booked tickets for sell-out RCB matches",
+        "category": "Automation",
+        "year": 2025
       },
       {
         "name": "GetPlaced Email Organizer",
@@ -317,7 +434,17 @@
         "linkText": "Private Tool",
         "description": "AI-powered placement email organizer that summarizes JDs and extracts keywords with LLMs, so no job opportunity slips through.",
         "tech": "Python, Email APIs, LLMs",
-        "metrics": "No more missed opportunities"
+        "metrics": "No more missed opportunities",
+        "category": "Automation",
+        "year": 2024
+      },
+      {
+        "name": "Groww Stock Analyzer - Chrome Extension",
+        "github_url": "https://github.com/myselfshravan/stock-analyzerr-extension",
+        "description": "One click on any Groww stock page scrapes the fundamentals and hands them to ChatGPT with an analysis prompt. Runs entirely in the browser.",
+        "tech": "Chrome extension, JavaScript, DOM scraping",
+        "category": "Automation",
+        "year": 2025
       }
     ],
     "tools": [
@@ -329,7 +456,9 @@
         "linkText": "Try It Out",
         "description": "Advanced GPA calculator and predictor using class averages, weights, and exponential factors to precisely forecast your academic trajectory",
         "tech": "Streamlit, Python",
-        "metrics": "Student productivity tool with 800+ logins"
+        "metrics": "Student productivity tool with 800+ logins",
+        "category": "Products",
+        "year": 2023
       },
       {
         "name": "FastIQ LLM Playground",
@@ -338,7 +467,9 @@
         "linkText": "View Project",
         "description": "Multi-API LLM playground with community-driven prompt templates showcasing the art of prompt engineering",
         "tech": "React, Firebase, Multiple LLM APIs",
-        "metrics": "Community-shared prompt templates across multiple LLM APIs"
+        "metrics": "Community-shared prompt templates across multiple LLM APIs",
+        "category": "AI & agents",
+        "year": 2024
       }
     ]
   },
@@ -482,47 +613,74 @@
       {
         "title": "6 AI Agents Ran a Hedge Fund for $0.87 a Day. ₹10 Lakh Became ₹23.66 Lakh in 10 Days.",
         "url": "https://blog.shravanrevanna.me/6-autonomous-ai-agents-trade-stocks-with-my-money-in-realtime",
-        "description": "Built sudo-trade, a multi-agent trading system where a bull agent and a bear agent fight over every trade before the system commits. Through the March 2026 crash, a ₹10L paper book became ₹23.66L in 10 days: 483 debates, 148 trades, 370K tokens, all for $0.87 a day."
+        "description": "Built sudo-trade, a multi-agent trading system where a bull agent and a bear agent fight over every trade before the system commits. Through the March 2026 crash, a ₹10L paper book became ₹23.66L in 10 days: 483 debates, 148 trades, 370K tokens, all for $0.87 a day.",
+        "date": "2026-03-23"
+      },
+      {
+        "title": "I Built My Own Ambilight for Under ₹1k, on the Same ESP32 That Runs My AI Desk Pet",
+        "url": "https://blog.shravanrevanna.me/i-built-my-own-ambilight-for-under-1k",
+        "description": "102 LEDs, one ESP32, firmware written from scratch and HyperHDR on a Mac: my monitor now bleeds its colours onto the wall in real time, and the same chip runs Dexi, my AI desk pet.",
+        "date": "2026-10-30"
       },
       {
         "title": "Reverse-Engineering a Xiaomi Camera Into a Self-Tracking Robot",
         "url": "https://blog.shravanrevanna.me/reverse-engineering-a-xiaomi-camera-into-a-self-tracking-robot",
-        "description": "Turned a sealed Xiaomi camera into a self-tracking robot on stock firmware, with no flashing and no cloud. Measured a 1.4s gap between command and visible motion that caps the control loop at 0.5Hz, then built the whole thing around it. Follows a person, a named object, or any box you drag on the frame."
+        "description": "Turned a sealed Xiaomi camera into a self-tracking robot on stock firmware, with no flashing and no cloud. Measured a 1.4s gap between command and visible motion that caps the control loop at 0.5Hz, then built the whole thing around it. Follows a person, a named object, or any box you drag on the frame.",
+        "date": "2026-09-16"
       },
       {
         "title": "I Built a Chrome Dino Game Environment for Humans, and Agents",
         "url": "https://blog.shravanrevanna.me/chrome-dino-game-environment",
-        "description": "Built a WebSocket-powered Chrome Dino environment where humans, bots, and LLMs play the same game. Solved inference latency by teaching an LLM to plan ahead instead of reacting, letting it run indefinitely at full speed."
+        "description": "Built a WebSocket-powered Chrome Dino environment where humans, bots, and LLMs play the same game. Solved inference latency by teaching an LLM to plan ahead instead of reacting, letting it run indefinitely at full speed.",
+        "date": "2026-07-27"
+      },
+      {
+        "title": "My Echo Dot Never Rejects a Question Now, and Runs My Whole Home on Groq",
+        "url": "https://blog.shravanrevanna.me/building-an-ai-alexa-with-groq",
+        "description": "A self-hosted Alexa skill with a Groq brain: ~0.8 s answers to anything, and plain-English control of lights, AC, gate and scenes.",
+        "date": "2026-07-07"
       },
       {
         "title": "Building an AI Pipeline That Lets a DJI Mini 3 Fly Itself",
         "url": "https://blog.shravanrevanna.me/dji-mini-3-ai-autonomous-drone",
-        "description": "Built an end-to-end autonomous flight stack for a stock DJI Mini 3 using RTMP streaming, YOLO object detection, object tracking, AI planning, and DJI Virtual Stick with built-in safety controls."
+        "description": "Built an end-to-end autonomous flight stack for a stock DJI Mini 3 using RTMP streaming, YOLO object detection, object tracking, AI planning, and DJI Virtual Stick with built-in safety controls.",
+        "date": "2026-07-05"
+      },
+      {
+        "title": "I Reverse-Engineered My ₹2k Mi Band to Read My Heart Rate Live on My Mac",
+        "url": "https://blog.shravanrevanna.me/i-reverse-engineered-my-2k-mi-band-to-read-my-heart-rate-live-on-my-mac-and-sync-with-smart-lights",
+        "description": "Cracked the auth handshake, fought the sensor and the Bluetooth gremlins, then synced my pulse to the smart lights.",
+        "date": "2026-06-18"
       },
       {
         "title": "How I Hacked My Smart Lights to Sync with Music, Video and My Stock Portfolio",
         "url": "https://blog.shravanrevanna.me/i-hacked-my-smart-lights-and-things-got-way-out-of-hand",
-        "description": "Sniffed my Philips Wiz bulbs, found an open UDP API, and turned them into a music visualizer, a DIY Ambilight and a live stock-portfolio ticker. Then things got way out of hand."
-      },
-      {
-        "title": "Inside NoteRep's AI Chatbot: Subtle Ads in Responses",
-        "url": "https://blog.shravanrevanna.me/a-brief-look-at-how-the-noterep-ai-chatbot-works",
-        "description": "How I built a Groq-powered chatbot for NoteRep that answers almost instantly, remembers context, and weaves trackable, monetizable ads into its replies without breaking the flow."
+        "description": "Sniffed my Philips Wiz bulbs, found an open UDP API, and turned them into a music visualizer, a DIY Ambilight and a live stock-portfolio ticker. Then things got way out of hand.",
+        "date": "2025-11-10"
       },
       {
         "title": "Building a Real-Time Betting Odds Monitor That Finds Guaranteed-Profit Arbitrage",
         "url": "https://blog.shravanrevanna.me/building-a-real-time-betting-odds-monitor-with-arbitrage-detection",
-        "description": "Built a Flask + WebSocket system that scrapes live odds, computes bookmaker margins, and flags guaranteed-profit arbitrage windows in real time."
+        "description": "Built a Flask + WebSocket system that scrapes live odds, computes bookmaker margins, and flags guaranteed-profit arbitrage windows in real time.",
+        "date": "2025-06-03"
       },
       {
         "title": "Clicks Before Chopsticks: Automating Sell-Out Restaurant Reservations",
         "url": "https://blog.shravanrevanna.me/automating-the-unautomatable-how-i-built-a-python-bot-to-snag-coveted-restaurant-reservations",
-        "description": "Wrote a Python bot that books Naru Noodle Bar faster than any human, beating its 2-minute Monday sellout every time."
+        "description": "Wrote a Python bot that books Naru Noodle Bar faster than any human, beating its 2-minute Monday sellout every time.",
+        "date": "2025-05-12"
+      },
+      {
+        "title": "Inside NoteRep's AI Chatbot: Subtle Ads in Responses",
+        "url": "https://blog.shravanrevanna.me/a-brief-look-at-how-the-noterep-ai-chatbot-works",
+        "description": "How I built a Groq-powered chatbot for NoteRep that answers almost instantly, remembers context, and weaves trackable, monetizable ads into its replies without breaking the flow.",
+        "date": "2024-07-17"
       },
       {
         "title": "How I Could Access Any Student's Data in My College",
         "url": "https://blog.shravanrevanna.me/how-i-can-access-any-students-data-in-our-college",
-        "description": "Found a vulnerability in my college's student information system that exposed every student's records, and what it says about access control."
+        "description": "Found a vulnerability in my college's student information system that exposed every student's records, and what it says about access control.",
+        "date": "2022-12-02"
       }
     ]
   },

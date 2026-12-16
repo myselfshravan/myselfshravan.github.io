@@ -3,6 +3,7 @@
 import React, { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { GitHubStats } from '@/components/github/github-stats';
+import { RecentlyShipped } from '@/components/github/recently-shipped';
 import posthog from 'posthog-js';
 import { useSectionTracker } from '@/hooks/use-section-tracker';
 
@@ -48,6 +49,7 @@ export function GitHubSection() {
         </motion.div>
 
         <GitHubStats />
+        <RecentlyShipped />
       </div>
     </section>
   );

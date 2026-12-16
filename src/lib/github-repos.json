@@ -1,0 +1,910 @@
+{
+  "user": "myselfshravan",
+  "synced_at": "2026-12-16T10:30:22.853Z",
+  "total_public_repos": 77,
+  "total_stars": 174,
+  "repos": [
+    {
+      "name": "iot-hacks",
+      "description": "ESP32 home hacks: a DIY Ambilight for under ₹1,000, Dexi the AI desk pet, and a reverse-engineered AC remote",
+      "stars": 13,
+      "language": "C++",
+      "homepage": null,
+      "pushed_at": "2026-12-16T10:06:41Z",
+      "topics": [
+        "ambilight",
+        "arduino",
+        "desk-pet",
+        "esp32",
+        "home-automation",
+        "hyperhdr",
+        "iot",
+        "ws2812b"
+      ]
+    },
+    {
+      "name": "myselfshravan",
+      "description": "README file",
+      "stars": 2,
+      "language": null,
+      "homepage": "https://github.com/myselfshravan",
+      "pushed_at": "2026-12-16T01:01:44Z",
+      "topics": [
+        "config",
+        "github-config",
+        "readme"
+      ]
+    },
+    {
+      "name": "LabHub",
+      "description": "GitLab that looks and feels like GitHub, and never shows you stale MR or pipeline status. Chrome extension for gitlab.com and self-hosted GitLab.",
+      "stars": 1,
+      "language": "TypeScript",
+      "homepage": null,
+      "pushed_at": "2026-11-18T05:55:30Z",
+      "topics": [
+        "browser-extension",
+        "chrome-extension",
+        "developer-tools",
+        "github",
+        "github-theme",
+        "gitlab",
+        "manifest-v3",
+        "typescript",
+        "wxt"
+      ]
+    },
+    {
+      "name": "switchman",
+      "description": "macOS browser picker that learns: routes every link to the right browser and learns rules from your choices",
+      "stars": 0,
+      "language": "Swift",
+      "homepage": null,
+      "pushed_at": "2026-11-08T21:37:08Z",
+      "topics": []
+    },
+    {
+      "name": "sidepage",
+      "description": "An independent digital publishing house: memoir and fiction collections, immutable editions, a reader built for long attention.",
+      "stars": 0,
+      "language": "TypeScript",
+      "homepage": "https://sidepage.vercel.app",
+      "pushed_at": "2026-11-06T15:00:33Z",
+      "topics": []
+    },
+    {
+      "name": "whispertxt",
+      "description": "Turn any audio or video into text in your browser. Open source, bring your own Groq key.",
+      "stars": 1,
+      "language": "TypeScript",
+      "homepage": "https://whispertxt.vercel.app",
+      "pushed_at": "2026-11-01T13:45:17Z",
+      "topics": [
+        "groq",
+        "react",
+        "transcription",
+        "webcodecs",
+        "whisper"
+      ]
+    },
+    {
+      "name": "myselfshravan.github.io",
+      "description": "This is my developer portfolio project to showcase my projects and experience.",
+      "stars": 5,
+      "language": "TypeScript",
+      "homepage": "https://shravanrevanna.me",
+      "pushed_at": "2026-11-01T13:29:22Z",
+      "topics": [
+        "developer-portfolio",
+        "mywork",
+        "portfolio",
+        "resume"
+      ]
+    },
+    {
+      "name": "cc-spend",
+      "description": "See what your Claude Code usage costs: tokens, API-equivalent spend and cache savings per day, model, project and session. Runs locally.",
+      "stars": 1,
+      "language": "HTML",
+      "homepage": null,
+      "pushed_at": "2026-10-18T21:30:07Z",
+      "topics": [
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cli",
+        "cost-tracking",
+        "dashboard",
+        "token-usage"
+      ]
+    },
+    {
+      "name": "NoteRep",
+      "description": "NoteRep: Project is an Open-Source Notes Sharing Platform - a comprehensive study material website for students of MSRIT.",
+      "stars": 8,
+      "language": "JavaScript",
+      "homepage": "https://noterep.vercel.app",
+      "pushed_at": "2026-10-14T19:53:11Z",
+      "topics": [
+        "msrit",
+        "nextjs",
+        "opensource",
+        "study-notes",
+        "tailwindcss"
+      ]
+    },
+    {
+      "name": "VigilAI-IoT-HealthMonitor",
+      "description": "AI-Integrated IoT health monitoring for enhanced care of elderly & physically challenged individuals. Features real-time alerts, fall detection & vitals.",
+      "stars": 0,
+      "language": "TypeScript",
+      "homepage": "https://vigilai-iot-health-monitor.vercel.app",
+      "pushed_at": "2026-09-30T06:35:12Z",
+      "topics": [
+        "ai",
+        "arduino",
+        "elderly-care",
+        "esp32",
+        "groq",
+        "healthcare",
+        "iot-application",
+        "llm",
+        "monitor"
+      ]
+    },
+    {
+      "name": "third-eye",
+      "description": "👁️ Open-source page-intelligence API - screenshot AND extract product images + data (title/brand/price/sizes) from any site, even bot-protected ones. Patchright stealth · Playwright · Fastify. Self-hosted, free.",
+      "stars": 3,
+      "language": "TypeScript",
+      "homepage": "https://github.com/myselfshravan/third-eye#readme",
+      "pushed_at": "2026-09-01T22:18:27Z",
+      "topics": [
+        "bot-detection",
+        "bullmq",
+        "canvaskit",
+        "docker",
+        "ecommerce",
+        "fastify",
+        "flutter",
+        "headless-chrome",
+        "nodejs",
+        "patchright",
+        "pdf",
+        "playwright",
+        "product-extraction",
+        "screenshot",
+        "screenshot-api",
+        "self-hosted",
+        "typescript",
+        "web-scraping",
+        "webgl",
+        "website-screenshot"
+      ]
+    },
+    {
+      "name": "lextex-homelab",
+      "description": "Lexi AI agent + Dextex WiFi = Lextex. A legendary WSL2 homelab with OpenClaw, Tailscale VPN, Cloudflare Tunnel, and 24/7 health monitoring.",
+      "stars": 2,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2026-08-21T10:54:21Z",
+      "topics": [
+        "ai-agent",
+        "cloudflare",
+        "health-monitoring",
+        "homelab",
+        "openclaw",
+        "self-hosted",
+        "systemd",
+        "tailscale",
+        "ubuntu",
+        "wsl2"
+      ]
+    },
+    {
+      "name": "DroidPin",
+      "description": "",
+      "stars": 0,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2026-07-30T03:04:39Z",
+      "topics": []
+    },
+    {
+      "name": "dinoz",
+      "description": "",
+      "stars": 0,
+      "language": "TypeScript",
+      "homepage": null,
+      "pushed_at": "2026-07-26T19:21:30Z",
+      "topics": []
+    },
+    {
+      "name": "lexi",
+      "description": "Give your Amazon Echo a Groq brain — a fast, self-hosted LLM Alexa skill (~0.8s replies, free). Runs on your machine behind a Cloudflare tunnel.",
+      "stars": 2,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2026-07-07T20:49:42Z",
+      "topics": [
+        "ai-assistant",
+        "alexa",
+        "alexa-skill",
+        "cloudflare-tunnel",
+        "echo-dot",
+        "flask",
+        "groq",
+        "llm",
+        "self-hosted",
+        "voice-assistant"
+      ]
+    },
+    {
+      "name": "dronemind",
+      "description": "Turn a DJI Mini 3 into an AI agent: live vision co-pilot and follow-me autonomy via a perceive-reason-act pipeline",
+      "stars": 0,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2026-07-05T19:31:24Z",
+      "topics": []
+    },
+    {
+      "name": "charis-ai",
+      "description": "",
+      "stars": 0,
+      "language": "TypeScript",
+      "homepage": "https://charis-ai-indol.vercel.app",
+      "pushed_at": "2026-06-16T14:12:21Z",
+      "topics": []
+    },
+    {
+      "name": "miband-lit",
+      "description": "Read your Mi Band 5's heart rate live on your Mac over BLE — auth handshake cracked, real-time Streamlit dashboard, two-way notifications, and a heartbeat-driven smart bulb. Python + bleak.",
+      "stars": 2,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2026-06-15T18:27:06Z",
+      "topics": [
+        "ble",
+        "bleak",
+        "bluetooth-low-energy",
+        "heart-rate",
+        "iot",
+        "macos",
+        "mi-band",
+        "miband5",
+        "python",
+        "reverse-engineering",
+        "smart-home",
+        "streamlit"
+      ]
+    },
+    {
+      "name": "ipl-match-tix",
+      "description": " IPL Match Ticket Notifier: Get real-time push notifications for IPL match ticket availability on TicketGenie, with any matches! This serverless application, built with Python Flask and deployed on Vercel, monitors TicketGenie, stores match details in Firebase Firestore, and sends notifications via Firebase Cloud Messaging for new IPL Matches.",
+      "stars": 2,
+      "language": "Python",
+      "homepage": "https://ipl-match-tix.vercel.app",
+      "pushed_at": "2026-05-05T05:49:40Z",
+      "topics": [
+        "automation",
+        "firebase",
+        "ipl",
+        "notification",
+        "script",
+        "tickets"
+      ]
+    },
+    {
+      "name": "sudo-trade-dashboard",
+      "description": "dashboard visibility of agents and PnL of sudo-trade",
+      "stars": 5,
+      "language": "TypeScript",
+      "homepage": null,
+      "pushed_at": "2026-03-23T07:30:50Z",
+      "topics": []
+    },
+    {
+      "name": "klydo-mcp",
+      "description": "🛍️ Fashion discovery MCP server for Indian Gen-Z. Enables Claude & AI assistants to search Klydo fashion products.",
+      "stars": 1,
+      "language": "Python",
+      "homepage": "https://pypi.org/project/klydo-mcp",
+      "pushed_at": "2026-02-22T19:54:44Z",
+      "topics": [
+        "ai",
+        "claude",
+        "e-commerce",
+        "fashion-ai",
+        "mcp",
+        "mcp-server"
+      ]
+    },
+    {
+      "name": "webpage-md-extractor",
+      "description": "",
+      "stars": 0,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2026-02-03T06:39:16Z",
+      "topics": []
+    },
+    {
+      "name": "redirectly",
+      "description": "",
+      "stars": 0,
+      "language": "TypeScript",
+      "homepage": "https://redirectly-indol.vercel.app",
+      "pushed_at": "2025-12-31T07:23:54Z",
+      "topics": []
+    },
+    {
+      "name": "EnigmaEscape",
+      "description": "Text Based Game where players make an AI say a specific phrase without asking directly",
+      "stars": 4,
+      "language": "Python",
+      "homepage": "https://enigma-escape-bot.streamlit.app",
+      "pushed_at": "2025-12-15T17:54:23Z",
+      "topics": [
+        "anyscale-endpoint",
+        "llama3",
+        "llm",
+        "streamlit",
+        "text-based-game"
+      ]
+    },
+    {
+      "name": "git-stats-api",
+      "description": "GitHub Stats API for portfolio website - Open Source",
+      "stars": 1,
+      "language": "TypeScript",
+      "homepage": "https://gitstatsapi.vercel.app/api/commits",
+      "pushed_at": "2025-12-14T18:44:16Z",
+      "topics": [
+        "api",
+        "github",
+        "github-config",
+        "open-source"
+      ]
+    },
+    {
+      "name": "linkedout",
+      "description": "Extension to download any LinkedIn profiles for data portability and analysis (Profile Scraper)",
+      "stars": 0,
+      "language": "JavaScript",
+      "homepage": null,
+      "pushed_at": "2025-12-13T15:54:46Z",
+      "topics": []
+    },
+    {
+      "name": "vibe-mailing-automation",
+      "description": "",
+      "stars": 0,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2025-12-13T10:23:19Z",
+      "topics": []
+    },
+    {
+      "name": "SponsorCatcher",
+      "description": "",
+      "stars": 0,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2025-12-12T22:05:17Z",
+      "topics": []
+    },
+    {
+      "name": "stock-analyzerr-extension",
+      "description": "🚀 One-click AI stock analysis | Extract data from Groww.in and auto-analyze with ChatGPT | Chrome Extension with zero manual intervention",
+      "stars": 1,
+      "language": "JavaScript",
+      "homepage": null,
+      "pushed_at": "2025-11-26T18:56:12Z",
+      "topics": []
+    },
+    {
+      "name": "droidvm-home",
+      "description": "Fast API endpoints for monitoring, executing cmds and managing an Android phone running Termux as a tiny home android servers.",
+      "stars": 1,
+      "language": "Python",
+      "homepage": "https://api.droidvm.dev",
+      "pushed_at": "2025-11-21T14:55:40Z",
+      "topics": []
+    },
+    {
+      "name": "droidvm",
+      "description": "DroidVM transforms old Android phones into lightweight home servers using Termux. It provides an automated setup for SSH, Python, tmux, Ubuntu (proot-distro), and optional Cloudflare Tunnel or Tailscale access. Ideal for learning Linux, hosting small APIs, or experimenting with home infrastructure using hardware you already own.",
+      "stars": 1,
+      "language": "Shell",
+      "homepage": null,
+      "pushed_at": "2025-11-16T17:21:47Z",
+      "topics": []
+    },
+    {
+      "name": "wiz-hack",
+      "description": "Beyond the app: A Python-powered toolkit to take over Philips Wiz smart lights. Features include local API control, music visualization, DIY Ambilight video sync, and stock market sentiment lighting.",
+      "stars": 30,
+      "language": "Python",
+      "homepage": "https://blog.shravanrevanna.me/i-hacked-my-smart-lights-and-things-got-way-out-of-hand",
+      "pushed_at": "2025-11-13T18:00:52Z",
+      "topics": [
+        "hacking",
+        "music",
+        "python",
+        "stock-market",
+        "wizlight"
+      ]
+    },
+    {
+      "name": "project-bcrs",
+      "description": "AI-powered cancer recurrence prediction system with survival models, counterfactuals, and an interactive clinical dashboard.",
+      "stars": 0,
+      "language": "Jupyter Notebook",
+      "homepage": null,
+      "pushed_at": "2025-11-02T21:15:04Z",
+      "topics": []
+    },
+    {
+      "name": "simple-mcp-server",
+      "description": "",
+      "stars": 0,
+      "language": "JavaScript",
+      "homepage": "https://simple-mcp-server-theta.vercel.app",
+      "pushed_at": "2025-08-27T19:15:54Z",
+      "topics": []
+    },
+    {
+      "name": "django-geo-attendance",
+      "description": "",
+      "stars": 0,
+      "language": "Python",
+      "homepage": "https://django-hello-world-seven-swart.vercel.app",
+      "pushed_at": "2025-08-24T21:25:01Z",
+      "topics": []
+    },
+    {
+      "name": "hyperstart-fullstack-ai",
+      "description": "Hyperstart is the CLI tool that creates complete, working applications - not just templates. Like Lovable/Bolt, but for your terminal.",
+      "stars": 0,
+      "language": "JavaScript",
+      "homepage": "https://www.npmjs.com/package/hyperstart-fullstack-ai",
+      "pushed_at": "2025-08-24T20:56:48Z",
+      "topics": []
+    },
+    {
+      "name": "unlinkedin",
+      "description": "",
+      "stars": 0,
+      "language": "JavaScript",
+      "homepage": null,
+      "pushed_at": "2025-08-17T10:17:06Z",
+      "topics": []
+    },
+    {
+      "name": "hdfc-statement-explorer",
+      "description": "A tool for efficiently managing HDFC bank statements. It allows users to upload, parse, and consolidate statements, providing transaction summaries, running balances, and secure access.",
+      "stars": 3,
+      "language": "TypeScript",
+      "homepage": "https://hdfc-statement-explorer.vercel.app",
+      "pushed_at": "2025-08-07T19:08:19Z",
+      "topics": [
+        "dashboard",
+        "dsa-algorithm",
+        "hdfc",
+        "parser",
+        "pgsql",
+        "shardcn",
+        "statement",
+        "supabase",
+        "typescript",
+        "vite"
+      ]
+    },
+    {
+      "name": "AmazonBarePrice",
+      "description": "A Chrome extension that enhances Amazon product pages by removing misleading EMI sections, providing a cleaner shopping experience.",
+      "stars": 0,
+      "language": "JavaScript",
+      "homepage": null,
+      "pushed_at": "2025-07-23T17:57:13Z",
+      "topics": []
+    },
+    {
+      "name": "GraniteRegulate",
+      "description": "Real-time GDPR & HIPAA Compliance, with Granite Precision.",
+      "stars": 0,
+      "language": "TypeScript",
+      "homepage": "https://granite-regulate.vercel.app",
+      "pushed_at": "2025-06-29T14:18:17Z",
+      "topics": []
+    },
+    {
+      "name": "socket-polling-project",
+      "description": "",
+      "stars": 1,
+      "language": "TypeScript",
+      "homepage": "https://socket-polling.vercel.app",
+      "pushed_at": "2025-06-18T14:26:21Z",
+      "topics": []
+    },
+    {
+      "name": "fandb-client-website",
+      "description": "Food & Beverage table ordering system built with React and TypeScript",
+      "stars": 2,
+      "language": "TypeScript",
+      "homepage": "https://fnb-client-website.vercel.app",
+      "pushed_at": "2025-06-14T09:21:03Z",
+      "topics": [
+        "nodejs",
+        "order-management",
+        "react",
+        "restaurent",
+        "typescript"
+      ]
+    },
+    {
+      "name": "AI-Meal-Planner",
+      "description": "This project is a meal planning app that generates personalized meal plans based on a user's caloric needs and Personal Information. It utilizes natural language processing to generate creative meal ideas using ingredients selected by the greedy algorithm.",
+      "stars": 58,
+      "language": "Python",
+      "homepage": "https://ai-meal-planner.streamlit.app",
+      "pushed_at": "2025-05-27T06:35:19Z",
+      "topics": [
+        "ai",
+        "anthropic",
+        "python",
+        "streamlit"
+      ]
+    },
+    {
+      "name": "pariScrapper",
+      "description": "A real-time betting odds monitor and API with basic arbitrage detection, featuring a Streamlit visualization of odds, probabilities, and bookmaker margins.",
+      "stars": 1,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2025-05-09T16:22:09Z",
+      "topics": [
+        "automation",
+        "betting",
+        "odds",
+        "parimatch",
+        "profits"
+      ]
+    },
+    {
+      "name": "CardSleightAnimation",
+      "description": "A playful web experiment showcasing an interactive card deck animation using pure HTML, CSS, and JavaScript. Drag the cards around and watch them smoothly swoop back into a randomized stack with a satisfying arc and spin effect.",
+      "stars": 0,
+      "language": "HTML",
+      "homepage": "https://myselfshravan.github.io/CardSleightAnimation/",
+      "pushed_at": "2025-05-09T15:41:53Z",
+      "topics": [
+        "component",
+        "mobile",
+        "slides",
+        "ui"
+      ]
+    },
+    {
+      "name": "GraphRAG",
+      "description": "",
+      "stars": 0,
+      "language": "Jupyter Notebook",
+      "homepage": null,
+      "pushed_at": "2025-01-02T13:11:21Z",
+      "topics": []
+    },
+    {
+      "name": "DSAAA",
+      "description": "DSA questions for SWE",
+      "stars": 1,
+      "language": null,
+      "homepage": null,
+      "pushed_at": "2024-10-08T18:36:24Z",
+      "topics": []
+    },
+    {
+      "name": "fastiq-genai",
+      "description": "FastIQ is an innovative platform designed to streamline the integration and utilization of multiple API providers for large language models (LLMs). Our platform serves as a hub for developers, researchers, and businesses to access a diverse range of AI models from leading providers such as Groq, OpenAI, Anyscale, and TogetherAI, among others.",
+      "stars": 1,
+      "language": "JavaScript",
+      "homepage": "http://fastiq.vercel.app",
+      "pushed_at": "2024-05-24T14:28:54Z",
+      "topics": [
+        "anyscale",
+        "api-endpoints",
+        "groq",
+        "openai",
+        "prompt-engineering",
+        "togetherai"
+      ]
+    },
+    {
+      "name": "generative_agents_mini_project",
+      "description": "",
+      "stars": 0,
+      "language": null,
+      "homepage": null,
+      "pushed_at": "2024-05-20T17:36:08Z",
+      "topics": []
+    },
+    {
+      "name": "shravan-developer-portfolio",
+      "description": "",
+      "stars": 0,
+      "language": "JavaScript",
+      "homepage": "https://myselfshravan.github.io/shravan-developer-portfolio",
+      "pushed_at": "2024-04-19T09:52:19Z",
+      "topics": []
+    },
+    {
+      "name": "CodeInsightAI",
+      "description": "AI-Assisted Development Tools for Enhanced Productivity and Project Comprehension",
+      "stars": 0,
+      "language": "Jupyter Notebook",
+      "homepage": null,
+      "pushed_at": "2024-04-16T06:38:09Z",
+      "topics": []
+    },
+    {
+      "name": "rag-langchain",
+      "description": "",
+      "stars": 0,
+      "language": "HTML",
+      "homepage": null,
+      "pushed_at": "2024-03-04T08:30:07Z",
+      "topics": []
+    },
+    {
+      "name": "pyspark-big-data",
+      "description": "This repo has a spark code for word count",
+      "stars": 0,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2024-01-08T04:58:23Z",
+      "topics": []
+    },
+    {
+      "name": "parent-portal-scraper",
+      "description": "",
+      "stars": 0,
+      "language": "Python",
+      "homepage": "https://parent-portal-scraper.vercel.app",
+      "pushed_at": "2024-01-07T06:25:00Z",
+      "topics": []
+    },
+    {
+      "name": "sis-scraper-flask",
+      "description": "",
+      "stars": 0,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2024-01-06T13:15:35Z",
+      "topics": []
+    },
+    {
+      "name": "flask-sis",
+      "description": "",
+      "stars": 0,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2024-01-06T11:24:39Z",
+      "topics": []
+    },
+    {
+      "name": "portfolio-project",
+      "description": "Into to Web Dev!",
+      "stars": 1,
+      "language": "HTML",
+      "homepage": "https://myselfshravan.github.io/portfolio-project/",
+      "pushed_at": "2023-12-15T08:28:39Z",
+      "topics": []
+    },
+    {
+      "name": "gdsc-ctf",
+      "description": "",
+      "stars": 0,
+      "language": null,
+      "homepage": "https://gdsc-ctf-sage.vercel.app",
+      "pushed_at": "2023-10-21T11:59:10Z",
+      "topics": []
+    },
+    {
+      "name": "HazeMaze-Website",
+      "description": "",
+      "stars": 0,
+      "language": "CSS",
+      "homepage": "https://myselfshravan.github.io/HazeMaze-Website",
+      "pushed_at": "2023-09-22T20:36:21Z",
+      "topics": []
+    },
+    {
+      "name": "GDSE-Event-by-Team-1",
+      "description": "Unleashing Creativity with OpenAI and Streamlit",
+      "stars": 0,
+      "language": "Python",
+      "homepage": "https://openai-api-integration.streamlit.app/",
+      "pushed_at": "2023-08-10T13:39:52Z",
+      "topics": [
+        "claude-api",
+        "openai-api",
+        "streamlit"
+      ]
+    },
+    {
+      "name": "Syllabus-GPT",
+      "description": "Syllabus GPT: Your interactive guide to seamless learning, providing instant assistance and comprehensive responses to your subject and unit inquiries.",
+      "stars": 1,
+      "language": "Python",
+      "homepage": "https://vtu-syllabus-gpt.streamlit.app",
+      "pushed_at": "2023-06-27T14:23:36Z",
+      "topics": [
+        "ai",
+        "anthropic-claude",
+        "python",
+        "streamlit"
+      ]
+    },
+    {
+      "name": "IntelliFind",
+      "description": "Streamlining the Lost and Found",
+      "stars": 0,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2023-06-23T03:37:40Z",
+      "topics": []
+    },
+    {
+      "name": "noterep-chat",
+      "description": "AI Chat bot built using API from Open AI.",
+      "stars": 1,
+      "language": "TypeScript",
+      "homepage": "https://noterep-chat.vercel.app",
+      "pushed_at": "2023-06-21T23:39:02Z",
+      "topics": []
+    },
+    {
+      "name": "mywebsites",
+      "description": "List of Websites that I have made.",
+      "stars": 1,
+      "language": "CSS",
+      "homepage": "https://myselfshravan.github.io/mywebsites/",
+      "pushed_at": "2023-06-16T03:15:42Z",
+      "topics": []
+    },
+    {
+      "name": "ProPrompt-ChatGPT-Prompts",
+      "description": "ProPrompt: Unleash the power of ChatGPT with a diverse and engaging prompt examples, perfect for inspiring creative conversations and exploring the capabilities of the model.",
+      "stars": 1,
+      "language": null,
+      "homepage": null,
+      "pushed_at": "2023-06-06T12:41:55Z",
+      "topics": []
+    },
+    {
+      "name": "keygainer",
+      "description": "It is a community-based application that provides links to the best resources available to learn new skills and enhance their knowledge.",
+      "stars": 0,
+      "language": "CSS",
+      "homepage": "https://myselfshravan.github.io/keygainer/",
+      "pushed_at": "2023-04-16T17:08:23Z",
+      "topics": [
+        "community",
+        "educational"
+      ]
+    },
+    {
+      "name": "Streamlit-Apps-Python",
+      "description": "This GitHub repository contains a collection of Streamlit apps developed for various purposes. ",
+      "stars": 1,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2023-03-28T18:10:34Z",
+      "topics": [
+        "streamlit"
+      ]
+    },
+    {
+      "name": "NoteRep-Forum",
+      "description": "Connecting College Students Thoughts through Community Forum",
+      "stars": 1,
+      "language": "TypeScript",
+      "homepage": "https://noterep-forum.vercel.app",
+      "pushed_at": "2023-03-26T05:08:23Z",
+      "topics": [
+        "firebase",
+        "forum",
+        "mantine-ui",
+        "nextjs"
+      ]
+    },
+    {
+      "name": "CampusQueries-Landing-Page",
+      "description": "Lost and found website that streamlines the process of reporting and recovering lost items on the college campus. The platform will allow students to quickly and easily report found items, and search for lost items.",
+      "stars": 6,
+      "language": "JavaScript",
+      "homepage": "https://campusqueries.vercel.app",
+      "pushed_at": "2023-02-20T19:55:49Z",
+      "topics": []
+    },
+    {
+      "name": "mylinktree",
+      "description": "Inspired by Linktree, the project aims to provide a centralized and organized platform for displaying all your social media handles in one place.",
+      "stars": 0,
+      "language": "CSS",
+      "homepage": null,
+      "pushed_at": "2023-02-06T04:36:10Z",
+      "topics": []
+    },
+    {
+      "name": "CampusQueries",
+      "description": "This is Campus Queries website with backend",
+      "stars": 2,
+      "language": "JavaScript",
+      "homepage": "https://campus-queries.vercel.app",
+      "pushed_at": "2023-01-28T09:32:10Z",
+      "topics": []
+    },
+    {
+      "name": "portfolio2.0",
+      "description": "",
+      "stars": 1,
+      "language": "HTML",
+      "homepage": null,
+      "pushed_at": "2022-08-06T22:13:19Z",
+      "topics": []
+    },
+    {
+      "name": "portfolio",
+      "description": "",
+      "stars": 1,
+      "language": "SCSS",
+      "homepage": "portfolio-myselfshravan.vercel.app",
+      "pushed_at": "2022-08-03T13:05:02Z",
+      "topics": []
+    },
+    {
+      "name": "idearepository",
+      "description": "",
+      "stars": 1,
+      "language": "EJS",
+      "homepage": "https://idearepository.herokuapp.com/",
+      "pushed_at": "2022-04-17T09:27:59Z",
+      "topics": []
+    },
+    {
+      "name": "SecureChoice",
+      "description": "Android App and Website are almost Ready. It is a work in progress, So check back often.",
+      "stars": 1,
+      "language": null,
+      "homepage": "https://znap.link/securechoice",
+      "pushed_at": "2022-04-05T07:01:28Z",
+      "topics": [
+        "android-application",
+        "project",
+        "startup",
+        "website"
+      ]
+    },
+    {
+      "name": "Wordle2.0",
+      "description": "",
+      "stars": 1,
+      "language": "Python",
+      "homepage": null,
+      "pushed_at": "2022-03-02T18:41:20Z",
+      "topics": []
+    },
+    {
+      "name": "Simple-No-Dice",
+      "description": "'Simple No Dice' is a basic Android app to roll a dice by taping on screen ranging from 1 to 6.",
+      "stars": 1,
+      "language": "Java",
+      "homepage": null,
+      "pushed_at": "2021-10-26T20:34:02Z",
+      "topics": []
+    }
+  ]
+}

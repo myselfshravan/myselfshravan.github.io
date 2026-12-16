@@ -20,8 +20,8 @@ import { SheetTitle } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
 
 const navItems = [
-  { name: 'Writing', href: '#writing' },
   { name: 'Projects', href: '#projects' },
+  { name: 'Writing', href: '#writing' },
   { name: 'GitHub', href: '#github' },
   { name: 'Skills', href: '#skills' },
   { name: 'Work', href: '#work' },

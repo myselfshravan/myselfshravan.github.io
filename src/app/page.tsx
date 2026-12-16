@@ -159,8 +159,8 @@ export default function Home() {
       <Header />
       <main className="pt-16">
         <Hero />
-        <Writing />
         <Projects />
+        <Writing />
         <GitHubSection />
         <Skills />
         <Work />

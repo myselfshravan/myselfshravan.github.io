@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
+    "sync:github": "node scripts/sync-github.mjs",
     "preview": "npx serve out",
     "start": "next start",
     "lint": "next lint",

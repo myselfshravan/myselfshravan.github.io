@@ -891,7 +891,7 @@ export function Hero() {
   };
 
   return (
-    <section className="hero-section min-h-screen flex items-center justify-center relative overflow-hidden bg-background">
+    <section className="hero-section py-8 md:min-h-[78vh] md:py-10 flex items-center justify-center relative overflow-hidden bg-background">
       {/* Terminal-style background grid */}
       <div className="absolute inset-0 opacity-[0.02]">
         <div

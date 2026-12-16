@@ -1,13 +1,13 @@
 'use client';
 
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Check, ExternalLink, FileText, Share2, Sparkles } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import portfolioData from '@/lib/portfolio-data.json';
 import { trackExternalLink } from '@/lib/click-tracker';
-import { buildBlogShareUrl, getBlogSlug } from '@/lib/blog-link';
+import { buildBlogShareUrl, getBlogSlug, readBlogParam } from '@/lib/blog-link';
 import { useBlogHighlight } from '@/hooks/use-blog-highlight';
 import { cn } from '@/lib/utils';
 import posthog from 'posthog-js';
@@ -15,11 +15,34 @@ import { useSectionTracker } from '@/hooks/use-section-tracker';
 
 type FeaturedPost = (typeof portfolioData.writing.featured_posts)[number];
 
+// Posts shown before "show more".
+const POSTS_PREVIEW = 4;
+
+function formatPostDate(iso: string): string {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', {
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+}
+
 export function Writing() {
   const sectionRef = useSectionTracker('writing');
   const { highlightedSlug, registerCard } = useBlogHighlight();
   const [copiedSlug, setCopiedSlug] = useState<string | null>(null);
   const reducedMotion = useReducedMotion();
+  const [showAll, setShowAll] = useState(false);
+  const posts = portfolioData.writing.featured_posts;
+  const expanded = showAll;
+
+  // A deep-linked post (?blog=<slug>) must be rendered before useBlogHighlight
+  // scrolls to it (~150 ms after mount), even when it sits past the preview.
+  useEffect(() => {
+    const slug = readBlogParam();
+    const at = posts.findIndex((p) => getBlogSlug(p.url) === slug);
+    if (at >= POSTS_PREVIEW) setShowAll(true);
+  }, [posts]);
+  const visiblePosts = expanded ? posts : posts.slice(0, POSTS_PREVIEW);
 
   const handleShare = useCallback(async (post: FeaturedPost) => {
     const slug = getBlogSlug(post.url);
@@ -57,7 +80,7 @@ export function Writing() {
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
-          {portfolioData.writing.featured_posts.map((post, index) => {
+          {visiblePosts.map((post, index) => {
             const slug = getBlogSlug(post.url);
             const isHighlighted = highlightedSlug === slug;
             const isCopied = copiedSlug === slug;
@@ -68,7 +91,7 @@ export function Writing() {
                 ref={registerCard(slug)}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.6, delay: index * 0.1 }}
+                transition={{ duration: 0.6, delay: Math.min(index, POSTS_PREVIEW) * 0.1 }}
                 viewport={{ once: true }}
               >
                 <Card
@@ -93,7 +116,10 @@ export function Writing() {
 
                   <CardHeader>
                     <div className="flex items-start justify-between">
-                      <FileText className="h-5 w-5 text-primary mt-1 flex-shrink-0" />
+                      <div className="mt-1 flex items-center gap-2 font-mono text-xs text-muted-foreground">
+                        <FileText className="h-4 w-4 text-primary flex-shrink-0" />
+                        <time dateTime={post.date}>{formatPostDate(post.date)}</time>
+                      </div>
                       <div className="relative flex items-center gap-0.5">
                         <Button
                           variant="ghost"
@@ -175,8 +201,23 @@ export function Writing() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
           viewport={{ once: true }}
-          className="text-center mt-12"
+          className="mt-12 flex flex-wrap items-center justify-center gap-4"
         >
+          {!expanded && posts.length > POSTS_PREVIEW && (
+            <Button
+              variant="outline"
+              size="lg"
+              onClick={() => {
+                setShowAll(true);
+                posthog.capture('writing_show_more_clicked', {
+                  hidden: posts.length - POSTS_PREVIEW,
+                });
+              }}
+              className="border-primary/30 hover:bg-primary/5 px-8 py-3 font-mono"
+            >
+              show {posts.length - POSTS_PREVIEW} more
+            </Button>
+          )}
           <Button
             size="lg"
             onClick={() => {

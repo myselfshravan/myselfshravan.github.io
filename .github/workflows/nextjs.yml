@@ -76,6 +76,13 @@ jobs:
           NODE_ENV: test
         run: npm test
 
+      # Refresh stars and last-push dates shown in Projects and GitHub.
+      # Keeps the committed snapshot if the API call fails.
+      - name: Sync GitHub repo snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run sync:github
+
       - name: Build with Next.js
         run: npm run build
         env:
