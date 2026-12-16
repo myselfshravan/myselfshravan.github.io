@@ -29,9 +29,29 @@ A cutting-edge portfolio website built with the latest web technologies, showcas
 - **Image Optimization**: Next.js Image component with lazy loading
 - **Code Splitting**: Automatic code splitting for optimal performance
 - **SEO Optimized**: Meta tags, Open Graph, and structured data
+- **Accessible**: zero axe WCAG 2 A/AA violations on desktop and mobile
 
+### Always current
 
-## � Contact
+- **Projects** come from `src/lib/portfolio-data.json`: featured flagships plus a filterable index.
+- **GitHub stars and the "recently shipped" feed** come from `src/lib/github-repos.json`, refreshed by `npm run sync:github` on every deploy.
+
+## 🛠 Development
+
+Requires Node 24 (`.nvmrc`).
+
+```bash
+npm ci
+npm run dev           # http://localhost:3000
+npm test              # jest
+npm run lint
+npm run sync:github   # refresh repo stars and push dates
+npm run build         # static export to out/
+```
+
+Every push to `main` builds and deploys to GitHub Pages (`.github/workflows/nextjs.yml`).
+
+## 📬 Contact
 
 **Shravan Revanna**
 

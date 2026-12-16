@@ -13,3 +13,6 @@ coverage/
 claude/*
 .claude
 latex_resume/
+# Generated
+tsconfig.tsbuildinfo
+repomix-output.xml
