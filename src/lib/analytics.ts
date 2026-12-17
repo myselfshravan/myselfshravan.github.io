@@ -12,6 +12,7 @@ import {
 import { Command, UserData, ButtonInteraction, ExternalLinkClick } from './types';
 import { detectDeviceInfo } from './deviceInfo';
 import { lookupHashMapping, validateHash, type HashMapping } from './hash-utils';
+import { isRecordableVisitor } from './visitor-filter';
 
 const USER_ID_KEY = 'portfolio_user_id';
 const USERS_COLLECTION = 'portfolio_users_prod';
@@ -34,6 +35,7 @@ export const getUserId = () => {
 };
 
 export const trackVisit = async (hash?: string) => {
+  if (!isRecordableVisitor()) return;
   const userId = getUserId();
   if (!userId || !db) return;
 
@@ -118,6 +120,7 @@ export const trackCommand = async (
   response?: string,
   type: 'terminal' | 'ai' = 'terminal',
 ) => {
+  if (!isRecordableVisitor()) return;
   const userId = getUserId();
   if (!userId || !db) return;
 
@@ -152,6 +155,7 @@ export const trackButtonClick = async (
     metadata?: Record<string, unknown>;
   },
 ) => {
+  if (!isRecordableVisitor()) return;
   const userId = getUserId();
   if (!userId || !db) return;
   const userRef = doc(db, USERS_COLLECTION, userId);
@@ -207,6 +211,7 @@ function createUrlHash(url: string): string {
 
 // External link tracking for interactionv2 - stored within user document
 export const trackExternalLinkClick = async (url: string, title: string) => {
+  if (!isRecordableVisitor()) return;
   const userId = getUserId();
   if (!userId || !db) return;
 

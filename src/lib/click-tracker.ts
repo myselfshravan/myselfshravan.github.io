@@ -1,5 +1,6 @@
 import { trackButtonClick } from './analytics';
 import { Timestamp } from 'firebase/firestore';
+import { isRecordableVisitor } from './visitor-filter';
 
 // Configuration for external API endpoints
 const API_CONFIG = {
@@ -243,7 +244,7 @@ export function createTrackingData(
 
 // External link tracking with sendBeacon for in-app browser reliability
 export function trackExternalLink(url: string, title: string) {
-  if (typeof window === 'undefined') return;
+  if (typeof window === 'undefined' || !isRecordableVisitor()) return;
 
   const userId =
     typeof localStorage !== 'undefined' ? localStorage.getItem('portfolio_user_id') : null;
