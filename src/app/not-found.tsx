@@ -9,6 +9,10 @@ import portfolioData from '@/lib/portfolio-data.json';
 // instead of stranding them on a 404.
 const LEGACY_PATH = /^\/(shravan\.github\.io(\/|$)|index\.html$)/;
 
+// Any older resume version (shared before it was replaced) and the short
+// `/resume` link both open the current resume.
+const RESUME_PATH = /^\/(Shravan_Resume_v\d+\.pdf|resume(\.pdf)?\/?)$/i;
+
 const BLOG_ORIGIN = new URL(portfolioData.writing.blog_url).origin;
 
 // Every blog post slug linked from the portfolio. Search engines and shared
@@ -32,6 +36,10 @@ export default function NotFound() {
     const { pathname, search, hash } = window.location;
     if (LEGACY_PATH.test(pathname)) {
       window.location.replace(`/${search}${hash}`);
+      return;
+    }
+    if (RESUME_PATH.test(pathname)) {
+      window.location.replace(`/${portfolioData.personal.resumeFile}`);
       return;
     }
     const slug = pathname.replace(/^\/|\/$/g, '');
