@@ -47,7 +47,7 @@ export const trackVisit = async (hash?: string) => {
     const serverTime = serverTimestamp();
     const timestamp = Timestamp.now();
 
-    // Get hash mapping (using XXX for organic visits)
+    // Look up the personal-link mapping; visits without a valid `s` param use 'organic'
     const hashToLookup = hash && validateHash(hash) ? hash : 'organic';
     const hashMapping = await lookupHashMapping(hashToLookup, userId);
 
