@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  # Runs on pushes to every branch (tags are skipped)
+  push:
+    branches: ['**']
+
+  # Runs on every pull request
+  pull_request:
+
+  # Allows you to run this workflow manually from the Actions tab
+  workflow_dispatch:
+
+# CI only reads the code: no secrets, no write access
+permissions:
+  contents: read
+
+# A newer push to the same branch or pull request cancels the older run
+concurrency:
+  group: 'ci-${{ github.ref }}'
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      # jest.setup.ts sets its own Firebase test values, so no env is needed here.
+      - name: Run tests
+        run: npm test
+
+      # The hero creates its Groq client while it renders, and groq-sdk throws
+      # when the key is missing, so the prerender needs a value. Every
+      # NEXT_PUBLIC_* var the code reads gets a placeholder, not a key: CI never
+      # calls Groq, Firebase or PostHog, and this build is never deployed.
+      - name: Build with Next.js
+        run: npm run build
+        env:
+          NEXT_PUBLIC_GROQ_API_KEY: 'ci-placeholder'
+          NEXT_PUBLIC_FIREBASE_API_KEY: 'ci-placeholder'
+          NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: 'ci-placeholder'
+          NEXT_PUBLIC_FIREBASE_PROJECT_ID: 'ci-placeholder'
+          NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET: 'ci-placeholder'
+          NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID: 'ci-placeholder'
+          NEXT_PUBLIC_FIREBASE_APP_ID: 'ci-placeholder'
+          NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID: 'ci-placeholder'
+          NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN: 'ci-placeholder'
+
+      # GitHub Pages serves out/, so the export must contain the home page
+      - name: Check the static export
+        run: |
+          if [ ! -f out/index.html ]; then
+            echo "Error: the build did not produce out/index.html"
+            exit 1
+          fi
+          echo "out/index.html is present"
