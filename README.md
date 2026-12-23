@@ -33,7 +33,7 @@ Type "clear" to reset the chat and "exit" to go back to the terminal.
 
 🤖 ai> show me his best projects
 🤖 Scrolled you to his projects. Three to start with:
-- sudo-trade: six AI agents argue bull vs bear before every trade. A ₹10L paper portfolio became ₹23.66L in 10 days.
+- sudo-trade: six AI agents argue bull vs bear before every trade. 483 debates, 148 paper trades, $0.87 a day.
 - DroneMind: a stock DJI Mini 3 that sees, plans and flies itself.
 - Atlas: every project he has ever built, mapped as a 3D universe.
 ↪ scrolled to projects

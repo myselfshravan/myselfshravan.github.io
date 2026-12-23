@@ -50,7 +50,7 @@ const AI_WELCOME = [
 // makes the AI act on the page, the next ones land the strongest stories.
 const AI_SUGGESTIONS = [
   'show me his best projects',
-  'how did his AI agents turn ₹10L into ₹23.66L?',
+  'why do his six AI agents argue before every trade?',
   'what is he building right now?',
   "what's the craziest hardware hack he's done?",
   'take me to everything he has built',

@@ -12,7 +12,7 @@
     "intro": [
       "AI Engineer at Confido Health, building CareOS: AI agents that move US healthcare from systems of record to systems of action, reaching 1 in 50 Americans.",
       "Built Klydo zero-to-one to ₹15.65 Cr GMV and 87K users, including Sherlock, an AI fraud agent that auto-decides 58% of credit orders and blocked ₹5.20 L of fraud at 100% precision.",
-      "Outside work, my AI agents turned a ₹10L paper portfolio into ₹23.66L in 10 days, fly a stock DJI Mini 3, and turn a sealed Xiaomi camera into a self-tracking robot.",
+      "Outside work, my AI agents argue over every paper trade before it happens, fly a stock DJI Mini 3, and turn a sealed Xiaomi camera into a self-tracking robot.",
       "Created NoteRep, the go-to study platform for 2,000+ students: 95K+ views, ~50K Google impressions and ~6K search clicks.",
       "300+ projects shipped, every one mapped in Atlas, with the best hacks written up on my blog, from smart-light takeovers to arbitrage bots."
     ],
@@ -139,9 +139,9 @@
         "name": "sudo-trade - 6 Autonomous AI Trading Agents",
         "blog_url": "https://blog.shravanrevanna.me/6-autonomous-ai-agents-trade-stocks-with-my-money-in-realtime",
         "linkText": "Read the Story",
-        "description": "Six AI agents that argue bull vs bear before every trade, then pull the trigger. Dropped into the March 2026 crash with a ₹10L book, they turned it into ₹23.66L in 10 days. Live market data, paper fills, and real execution is one place_order() away.",
+        "description": "Six AI agents that argue bull vs bear before every trade, then pull the trigger. Every trade has to survive two rounds of debate and a neutral judge, on live market data, for $0.87 of AI spend in a day. Live market data, paper fills, and real execution is one place_order() away.",
         "tech": "Multi-agent orchestration, LLMs, real-time market data",
-        "metrics": "₹10L → ₹23.66L in 10 days, 483 debates, 148 trades, all for $0.87 a day",
+        "metrics": "6 agents, 483 debates, 148 paper trades, all for $0.87 a day",
         "category": "AI & agents",
         "year": 2026,
         "featured": true
@@ -278,7 +278,7 @@
         "linkText": "Try Web App",
         "description": "Personalized BMI-based meal generator using Llama 70B to craft perfect calorie-matched nutrition plans tailored to your body's needs",
         "tech": "Python, Streamlit, Llama 70B LLM",
-        "metrics": "56 GitHub stars and 41 Forks",
+        "metrics": "58 GitHub stars and 41 forks",
         "category": "AI & agents",
         "year": 2023
       },
@@ -392,7 +392,7 @@
         "linkText": "View Project",
         "description": "Sniffed Philips Wiz bulbs, found they take raw JSON over UDP 38899, and turned them into a music visualizer, a DIY Ambilight and a live stock-market ticker.",
         "tech": "Python, local UDP API, Groww API",
-        "metrics": "19 GitHub stars, ~93ms Ambilight sync, earned official Groww API access",
+        "metrics": "30 GitHub stars, ~93ms Ambilight sync, earned official Groww API access",
         "category": "Hardware hacks",
         "year": 2025
       },
@@ -611,9 +611,9 @@
     "blog_url": "https://blog.shravanrevanna.me",
     "featured_posts": [
       {
-        "title": "6 AI Agents Ran a Hedge Fund for $0.87 a Day. ₹10 Lakh Became ₹23.66 Lakh in 10 Days.",
+        "title": "6 AI Agents Ran a Paper Hedge Fund for $0.87 a Day",
         "url": "https://blog.shravanrevanna.me/6-autonomous-ai-agents-trade-stocks-with-my-money-in-realtime",
-        "description": "Built sudo-trade, a multi-agent trading system where a bull agent and a bear agent fight over every trade before the system commits. Through the March 2026 crash, a ₹10L paper book became ₹23.66L in 10 days: 483 debates, 148 trades, 370K tokens, all for $0.87 a day.",
+        "description": "Built sudo-trade, a multi-agent trading system where a bull agent and a bear agent fight over every trade before the system commits. It ran through the March 2026 crash: 483 debates, 148 trades, 370K tokens, all for $0.87 a day.",
         "date": "2026-03-23"
       },
       {
